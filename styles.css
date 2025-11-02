@@ -1,0 +1,85 @@
+:root{
+    --primary-color:#3cd1ff;
+    --secondary-color:#131a28;
+    --base-color:whitesmoke;
+}
+
+
+body{
+    background-color: #0d0d0d;
+    color: var(--base-color);
+    padding: 0px 40px;
+    font-family:  Helvetica, Arial, sans-serif;    
+    min-width: 600px;
+}
+
+h1{
+    margin-bottom: 8px;
+    font-weight: 900;
+    font-size: 40px;
+}
+
+#bottom-heading{
+    color: var(--primary-color);
+}
+
+h3{
+    margin: 10px 0px;
+    font-weight: 100;
+    font-size: 16px;
+
+}
+
+button{
+    margin: 40px 0px 25px 0px;
+    padding: 10px 20px;
+    color: #040530;
+    background-color:var(--primary-color);
+    border-radius: 8px;
+    font-size: 17px;
+    border: none;
+    font-weight:500;
+}
+
+hr{
+    border: none;
+    background-color: var(--secondary-color);
+    height: 1px;
+}
+
+.password-area{
+    display: flex;
+    justify-content:flex-start;    
+    
+}
+
+.password-div{
+    background-color: var(--secondary-color);
+    border-radius: 8px;
+    padding: 0px 15px;
+    margin-right: 12px
+    
+}
+
+.pass-el{
+    color: whitesmoke;
+    min-height: 15px;
+    min-width: 200px;
+    text-align: center;
+}
+
+.pass-el:hover{
+    color:var(--primary-color);
+    cursor: copy;
+}
+
+#message-el{
+    color: rgb(97, 97, 97);
+    font-weight: 100;
+    font-size: 12px;
+    text-align: left;
+    margin-top: 20px;
+    font-style: italic;
+    
+}
+
